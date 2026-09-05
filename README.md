@@ -1,5 +1,5 @@
-# # <img src="https://img.icons8.com/?size=50&id=81093&format=png&color=000000" align="center"/> SQL Retail Sales Analysis
-### Esquema Dimensional y Análisis Avanzado de Ventas en SQL Server
+# <img src="https://img.icons8.com/?size=50&id=81093&format=png&color=000000" align="center"/> SQL Retail Sales Analysis
+## Esquema Dimensional y Análisis Avanzado de Ventas en SQL Server
 
 > **EN** · SQL Server project for retail sales analysis of cleaning products (Cloralex, Vanish, Clorox, Blancatel, OxiClean and others) across 6 Mexican regions. Covers full DDL design with FK/PK constraints, SSMS data loading via Import Wizard, 8 data quality validations, and 16 analytical queries using window functions, CTEs, YoY growth, ABC/Pareto classification and product lifecycle status.
 >
